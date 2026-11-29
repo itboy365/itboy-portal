@@ -37,10 +37,10 @@
 
   <!-- 日期 -->
   <text x="40" y="130" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="38"
-        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-11-28</text>
+        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-11-29</text>
 
   <text x="40" y="162" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#8b949e" letter-spacing="0.5">星期六 · 丙午年十月廿一</text>
+        fill="#8b949e" letter-spacing="0.5">星期日 · 丙午年十月廿一</text>
 
   <!-- 分隔线 1 -->
   <line x1="40" y1="195" x2="760" y2="195"
@@ -87,15 +87,15 @@
   <text x="40" y="465" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">壹</text>
   <text x="80" y="465" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">统计局：前 10 个月全国规模以上工业企业利润增长 16.0%，高技术制…</text>
+        fill="#e8edf2">气象台：湖北、湖南、江西等地下周局部气温或回暖至 30℃，较常年同期偏高…</text>
   <text x="40" y="505" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">贰</text>
   <text x="80" y="505" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">《大额存单管理办法》公布：个人投资人认购大额存单起点降为不低于 10 万…</text>
+        fill="#e8edf2">今年前 10 个月物流业总收入 12.3 万亿元，同比增长 4.2%，稳…</text>
   <text x="40" y="545" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">叁</text>
   <text x="80" y="545" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">央行发布人民币存贷款利率管理新规：取消贷款罚息利率的上下限，明年 3 月…</text>
+        fill="#e8edf2">数据显示：全国电视开机率已降至 30%，开机广告、套娃会员劝退用户</text>
 
   <!-- 网址 -->
   <text x="760" y="588" text-anchor="end"
