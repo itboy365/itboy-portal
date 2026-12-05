@@ -37,10 +37,10 @@
 
   <!-- 日期 -->
   <text x="40" y="130" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="38"
-        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-04</text>
+        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-05</text>
 
   <text x="40" y="162" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#8b949e" letter-spacing="0.5">星期五 · 丙午年十月廿七</text>
+        fill="#8b949e" letter-spacing="0.5">星期六 · 丙午年十月廿七</text>
 
   <!-- 分隔线 1 -->
   <line x1="40" y1="195" x2="760" y2="195"
@@ -67,11 +67,11 @@
         fill="#5a636e" letter-spacing="1.5">今日金价</text>
 
   <text x="460" y="292" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="46"
-        font-weight="700" fill="#c9a961">813.22<tspan
+        font-weight="700" fill="#c9a961">813<tspan
         font-size="16" opacity="0.7"> 元/克</tspan></text>
 
   <text x="460" y="348" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="13"
-        fill="#8b949e">高 813.22 · 低 813.22</text>
+        fill="#8b949e">高 813.22 · 低 813</text>
 
   <!-- 分隔线 2 -->
   <line x1="40" y1="388" x2="760" y2="388"
@@ -87,15 +87,15 @@
   <text x="40" y="465" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">壹</text>
   <text x="80" y="465" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">超强厄尔尼诺峰值状态将持续，本月将有 4 次冷空气，分别为：4 日至 8…</text>
+        fill="#e8edf2">11 月中国物流业景气指数为 50.9%，较上月有小幅回落，但已连续 7…</text>
   <text x="40" y="505" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">贰</text>
   <text x="80" y="505" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">中疾控：流感病毒检测阳性率继续上升，全国整体处于中流行水平</text>
+        fill="#e8edf2">今年中国电子竞技产业收入达 300.61 亿元，同比增长 2.49%；用…</text>
   <text x="40" y="545" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">叁</text>
   <text x="80" y="545" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">机构：重点城市二手住宅 11 月成交同比增 17%，港澳居民赴大湾区购房…</text>
+        fill="#e8edf2">两部门出台新规：全链条治理涉企乱收费，为企业减负，将于 2027 年 1…</text>
 
   <!-- 网址 -->
   <text x="760" y="588" text-anchor="end"
