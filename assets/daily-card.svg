@@ -37,10 +37,10 @@
 
   <!-- 日期 -->
   <text x="40" y="130" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="38"
-        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-05</text>
+        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-06</text>
 
   <text x="40" y="162" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#8b949e" letter-spacing="0.5">星期六 · 丙午年十月廿八</text>
+        fill="#8b949e" letter-spacing="0.5">星期日 · 丙午年十月廿八</text>
 
   <!-- 分隔线 1 -->
   <line x1="40" y1="195" x2="760" y2="195"
@@ -87,15 +87,15 @@
   <text x="40" y="465" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">壹</text>
   <text x="80" y="465" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">11 月中国物流业景气指数为 50.9%，较上月有小幅回落，但已连续 7…</text>
+        fill="#e8edf2">11 月中国仓储指数为 51.4%，较上月回升 1.6 个百分点，时隔三…</text>
   <text x="40" y="505" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">贰</text>
   <text x="80" y="505" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">今年中国电子竞技产业收入达 300.61 亿元，同比增长 2.49%；用…</text>
+        fill="#e8edf2">11 月中国大宗商品价格指数为 131.9 点，同比上涨 15.5%</text>
   <text x="40" y="545" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">叁</text>
   <text x="80" y="545" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">两部门出台新规：全链条治理涉企乱收费，为企业减负，将于 2027 年 1…</text>
+        fill="#e8edf2">多家银行宣布：下调存款利率，调整覆盖短、中、长期多个期限</text>
 
   <!-- 网址 -->
   <text x="760" y="588" text-anchor="end"
