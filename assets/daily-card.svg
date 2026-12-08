@@ -37,10 +37,10 @@
 
   <!-- 日期 -->
   <text x="40" y="130" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="38"
-        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-07</text>
+        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-08</text>
 
   <text x="40" y="162" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#8b949e" letter-spacing="0.5">星期一 · 丙午年十月三十</text>
+        fill="#8b949e" letter-spacing="0.5">星期二 · 丙午年十月三十</text>
 
   <!-- 分隔线 1 -->
   <line x1="40" y1="195" x2="760" y2="195"
@@ -67,11 +67,11 @@
         fill="#5a636e" letter-spacing="1.5">今日金价</text>
 
   <text x="460" y="292" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="46"
-        font-weight="700" fill="#c9a961">810.13<tspan
+        font-weight="700" fill="#c9a961">812.9<tspan
         font-size="16" opacity="0.7"> 元/克</tspan></text>
 
   <text x="460" y="348" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="13"
-        fill="#8b949e">高 813.93 · 低 809.31</text>
+        fill="#8b949e">高 813.93 · 低 806.62</text>
 
   <!-- 分隔线 2 -->
   <line x1="40" y1="388" x2="760" y2="388"
@@ -87,15 +87,15 @@
   <text x="40" y="465" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">壹</text>
   <text x="80" y="465" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">多个热门旅游城市酒店提前挂出 2027 年春节房价，有酒店标价从 459…</text>
+        fill="#e8edf2">暴雪、寒潮等 4 预警齐发：江西、湖南、广西等局地降温可达 14 至 1…</text>
   <text x="40" y="505" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">贰</text>
   <text x="80" y="505" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">年末多家中小银行再掀存款降息潮，部分‌长期限利率‌与国有大行持平甚至‌倒…</text>
+        fill="#e8edf2">医保个人账户跨省共济全面支持跨省就医购药使用，覆盖所有省份、所有统筹地区</text>
   <text x="40" y="545" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">叁</text>
   <text x="80" y="545" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">乘联分会崔东树：今年前 11 月新车共 144 款，自主品牌包揽 114…</text>
+        fill="#e8edf2">2026 年访澳旅客累计已突破 4000 万人次，较 2025 年提前…</text>
 
   <!-- 网址 -->
   <text x="760" y="588" text-anchor="end"
