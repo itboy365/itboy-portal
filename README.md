@@ -10,7 +10,7 @@ iTboy 是一个个人维护的信息聚合站点，每天自动更新 3 次，
 
 ## 🌐 站点地址
 
-https://www.itboy.top
+https://itboy.top
 
 ## ⏰ 更新频率
 

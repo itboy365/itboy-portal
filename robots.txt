@@ -1,5 +1,5 @@
 # ==========================================
-# iTboy 门户 - 每日信息聚合 (https://www.itboy.top)
+# iTboy 门户 - 每日信息聚合 (https://itboy.top)
 # 策略：全量放行搜索引擎，禁止纯AI训练，允许AI搜索
 # ==========================================
 
@@ -22,4 +22,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://www.itboy.top/sitemap.xml
+Sitemap: https://itboy.top/sitemap.xml
