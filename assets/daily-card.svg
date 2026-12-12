@@ -37,10 +37,10 @@
 
   <!-- 日期 -->
   <text x="40" y="130" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="38"
-        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-11</text>
+        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-12</text>
 
   <text x="40" y="162" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#8b949e" letter-spacing="0.5">星期五 · 丙午年十一月初四</text>
+        fill="#8b949e" letter-spacing="0.5">星期六 · 丙午年十一月初四</text>
 
   <!-- 分隔线 1 -->
   <line x1="40" y1="195" x2="760" y2="195"
@@ -67,11 +67,11 @@
         fill="#5a636e" letter-spacing="1.5">今日金价</text>
 
   <text x="460" y="292" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="46"
-        font-weight="700" fill="#c9a961">800.91<tspan
+        font-weight="700" fill="#c9a961">802.52<tspan
         font-size="16" opacity="0.7"> 元/克</tspan></text>
 
   <text x="460" y="348" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="13"
-        fill="#8b949e">高 805.22 · 低 783.86</text>
+        fill="#8b949e">高 802.52 · 低 802.52</text>
 
   <!-- 分隔线 2 -->
   <line x1="40" y1="388" x2="760" y2="388"
@@ -87,15 +87,15 @@
   <text x="40" y="465" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">壹</text>
   <text x="80" y="465" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">中央气象台：12 日至 15 日，山西、山东等地有大到暴雪，河南、湖北局…</text>
+        fill="#e8edf2">我国多地将冷如三九四九，预计这一偏低状态将持续至 12 月 20 日前后</text>
   <text x="40" y="505" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">贰</text>
   <text x="80" y="505" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">发改委：12 月 10 日 24 时国内成品油价格不作调整，是今年第三次…</text>
+        fill="#e8edf2">“秋假” 结束 “雪假” 来了，多个热门雪场的儿童滑雪营、研学营预订量翻…</text>
   <text x="40" y="545" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">叁</text>
   <text x="80" y="545" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">中央定调明年继续 "国补"，专家称补贴范围有望扩容，家政、养老、文旅都可…</text>
+        fill="#e8edf2">联合国旅游组织评选 2026 年 “最佳旅游乡村”：我国浙江径山村、安徽…</text>
 
   <!-- 网址 -->
   <text x="760" y="588" text-anchor="end"
