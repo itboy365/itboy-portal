@@ -37,10 +37,10 @@
 
   <!-- 日期 -->
   <text x="40" y="130" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="38"
-        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-13</text>
+        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-14</text>
 
   <text x="40" y="162" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#8b949e" letter-spacing="0.5">星期日 · 丙午年十一月初六</text>
+        fill="#8b949e" letter-spacing="0.5">星期一 · 丙午年十一月初六</text>
 
   <!-- 分隔线 1 -->
   <line x1="40" y1="195" x2="760" y2="195"
@@ -67,11 +67,11 @@
         fill="#5a636e" letter-spacing="1.5">今日金价</text>
 
   <text x="460" y="292" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="46"
-        font-weight="700" fill="#c9a961">797.4<tspan
+        font-weight="700" fill="#c9a961">795.77<tspan
         font-size="16" opacity="0.7"> 元/克</tspan></text>
 
   <text x="460" y="348" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="13"
-        fill="#8b949e">高 806.21 · 低 796.67</text>
+        fill="#8b949e">高 806.21 · 低 794.53</text>
 
   <!-- 分隔线 2 -->
   <line x1="40" y1="388" x2="760" y2="388"
@@ -87,15 +87,15 @@
   <text x="40" y="465" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">壹</text>
   <text x="80" y="465" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">中央气象台：14 日至 15 日为雨雪最强时段，陕西、河南、湖北、安徽等…</text>
+        fill="#e8edf2">多部门会商：本轮雨雪冰冻天气河南、安徽、湖北、湖南等地部分地区雨雪日数较…</text>
   <text x="40" y="505" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">贰</text>
   <text x="80" y="505" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">2026 最具幸福感城市名单揭晓：杭州连续 20 年上榜，全国唯一；浙江…</text>
+        fill="#e8edf2">11 省区国省干线的 54 个路段因降雪封闭管控；三部门向河南、湖北、湖…</text>
   <text x="40" y="545" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">叁</text>
   <text x="80" y="545" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">长江经济带协同指数最新发布：110 城综合指数平均值提高 5.32%，上…</text>
+        fill="#e8edf2">世界羽联巡回赛总决赛：国羽收获女单、女双、混双冠军</text>
 
   <!-- 网址 -->
   <text x="760" y="588" text-anchor="end"
