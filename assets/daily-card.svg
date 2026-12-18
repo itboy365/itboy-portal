@@ -37,10 +37,10 @@
 
   <!-- 日期 -->
   <text x="40" y="130" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="38"
-        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-17</text>
+        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-18</text>
 
   <text x="40" y="162" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#8b949e" letter-spacing="0.5">星期四 · 丙午年十一月初九</text>
+        fill="#8b949e" letter-spacing="0.5">星期五 · 丙午年十一月初十</text>
 
   <!-- 分隔线 1 -->
   <line x1="40" y1="195" x2="760" y2="195"
@@ -53,25 +53,25 @@
         fill="#5a636e" letter-spacing="1.5">本周摸鱼</text>
 
   <text x="40" y="292" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="46"
-        font-weight="700" fill="#5ec9b8">57<tspan font-size="22"
+        font-weight="700" fill="#5ec9b8">71<tspan font-size="22"
         opacity="0.7">%</tspan></text>
 
   <rect x="40" y="312" width="300" height="4" rx="2" fill="#1a2028"/>
-  <rect x="40" y="312" width="171" height="4" rx="2" fill="#00e0b8"/>
+  <rect x="40" y="312" width="213" height="4" rx="2" fill="#00e0b8"/>
 
   <text x="40" y="348" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="13"
-        fill="#8b949e">距离周末还有 2 天</text>
+        fill="#8b949e">距离周末还有 1 天</text>
 
   <!-- 金价 -->
   <text x="460" y="235" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="12"
         fill="#5a636e" letter-spacing="1.5">今日金价</text>
 
   <text x="460" y="292" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="46"
-        font-weight="700" fill="#c9a961">795.3<tspan
+        font-weight="700" fill="#c9a961">797.51<tspan
         font-size="16" opacity="0.7"> 元/克</tspan></text>
 
   <text x="460" y="348" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="13"
-        fill="#8b949e">高 798.3 · 低 791.21</text>
+        fill="#8b949e">高 799.28 · 低 796.87</text>
 
   <!-- 分隔线 2 -->
   <line x1="40" y1="388" x2="760" y2="388"
@@ -87,15 +87,15 @@
   <text x="40" y="465" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">壹</text>
   <text x="80" y="465" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">元旦不调休，铁路官方购票日历公布：12 月 18 日可以购买元旦假期首日…</text>
+        fill="#e8edf2">2027 年总台羊年春晚吉祥物发布：“美绵绵”“祥绵绵”“善绵绵” 三只…</text>
   <text x="40" y="505" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">贰</text>
   <text x="80" y="505" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">哈尔滨冰雪大世界开园首日 “霸榜” 全国热门景区：元旦及春节门票预订中均…</text>
+        fill="#e8edf2">羊年第一波福利来袭：上海野生动物园对属羊游客免费，多地景区将推出 “羊”…</text>
   <text x="40" y="545" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">叁</text>
   <text x="80" y="545" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">新一轮大范围雨雪即将来袭，渝甘鄂等 6 省份 13 条高速公路道路结冰风…</text>
+        fill="#e8edf2">国铁集团：全国铁路今年发送旅游旅客 14.4 亿人次，占全国铁路总客流的…</text>
 
   <!-- 网址 -->
   <text x="760" y="588" text-anchor="end"
