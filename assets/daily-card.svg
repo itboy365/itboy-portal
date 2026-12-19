@@ -37,10 +37,10 @@
 
   <!-- 日期 -->
   <text x="40" y="130" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="38"
-        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-18</text>
+        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-19</text>
 
   <text x="40" y="162" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#8b949e" letter-spacing="0.5">星期五 · 丙午年十一月十一</text>
+        fill="#8b949e" letter-spacing="0.5">星期六 · 丙午年十一月十一</text>
 
   <!-- 分隔线 1 -->
   <line x1="40" y1="195" x2="760" y2="195"
@@ -67,11 +67,11 @@
         fill="#5a636e" letter-spacing="1.5">今日金价</text>
 
   <text x="460" y="292" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="46"
-        font-weight="700" fill="#c9a961">791.38<tspan
+        font-weight="700" fill="#c9a961">791<tspan
         font-size="16" opacity="0.7"> 元/克</tspan></text>
 
   <text x="460" y="348" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="13"
-        fill="#8b949e">高 791.38 · 低 791.38</text>
+        fill="#8b949e">高 791.5 · 低 791</text>
 
   <!-- 分隔线 2 -->
   <line x1="40" y1="388" x2="760" y2="388"
@@ -87,15 +87,15 @@
   <text x="40" y="465" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">壹</text>
   <text x="80" y="465" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">2027 年总台羊年春晚吉祥物发布：“美绵绵”“祥绵绵”“善绵绵” 三只…</text>
+        fill="#e8edf2">元旦假期旅游预订升温：跨年当天 “南北两头热”，演唱会带动周边酒店预订涨…</text>
   <text x="40" y="505" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">贰</text>
   <text x="80" y="505" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">羊年第一波福利来袭：上海野生动物园对属羊游客免费，多地景区将推出 “羊”…</text>
+        fill="#e8edf2">财政部：前 11 月全国税收收入 17.41 万亿元，增长 5.6%；个…</text>
   <text x="40" y="545" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">叁</text>
   <text x="80" y="545" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">国铁集团：全国铁路今年发送旅游旅客 14.4 亿人次，占全国铁路总客流的…</text>
+        fill="#e8edf2">中疾控：全国流感处于中流行水平，人偏肺病毒检测阳性率有上升</text>
 
   <!-- 网址 -->
   <text x="760" y="588" text-anchor="end"
