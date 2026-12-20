@@ -37,10 +37,10 @@
 
   <!-- 日期 -->
   <text x="40" y="130" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="38"
-        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-19</text>
+        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-20</text>
 
   <text x="40" y="162" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#8b949e" letter-spacing="0.5">星期六 · 丙午年十一月十一</text>
+        fill="#8b949e" letter-spacing="0.5">星期日 · 丙午年十一月十二</text>
 
   <!-- 分隔线 1 -->
   <line x1="40" y1="195" x2="760" y2="195"
@@ -53,14 +53,14 @@
         fill="#5a636e" letter-spacing="1.5">本周摸鱼</text>
 
   <text x="40" y="292" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="46"
-        font-weight="700" fill="#5ec9b8">86<tspan font-size="22"
+        font-weight="700" fill="#5ec9b8">100<tspan font-size="22"
         opacity="0.7">%</tspan></text>
 
   <rect x="40" y="312" width="300" height="4" rx="2" fill="#1a2028"/>
-  <rect x="40" y="312" width="258" height="4" rx="2" fill="#00e0b8"/>
+  <rect x="40" y="312" width="300" height="4" rx="2" fill="#00e0b8"/>
 
   <text x="40" y="348" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="13"
-        fill="#8b949e">距离周末还有 0 天</text>
+        fill="#8b949e">距离周末还有 6 天</text>
 
   <!-- 金价 -->
   <text x="460" y="235" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="12"
@@ -87,15 +87,15 @@
   <text x="40" y="465" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">壹</text>
   <text x="80" y="465" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">元旦假期旅游预订升温：跨年当天 “南北两头热”，演唱会带动周边酒店预订涨…</text>
+        fill="#e8edf2">南方大范围雨雪开始减弱，20 日至 21 日多地气温将创今年下半年来新低…</text>
   <text x="40" y="505" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">贰</text>
   <text x="80" y="505" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">财政部：前 11 月全国税收收入 17.41 万亿元，增长 5.6%；个…</text>
+        fill="#e8edf2">国家能源局：光伏今年内已成装机第一大电源，预计年底将达 13.8 亿千瓦</text>
   <text x="40" y="545" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">叁</text>
   <text x="80" y="545" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">中疾控：全国流感处于中流行水平，人偏肺病毒检测阳性率有上升</text>
+        fill="#e8edf2">多数 985 高校已出现本研倒挂现象，研究生 8 年扩招超 70%</text>
 
   <!-- 网址 -->
   <text x="760" y="588" text-anchor="end"
