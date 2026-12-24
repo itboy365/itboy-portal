@@ -37,10 +37,10 @@
 
   <!-- 日期 -->
   <text x="40" y="130" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="38"
-        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-23</text>
+        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-24</text>
 
   <text x="40" y="162" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#8b949e" letter-spacing="0.5">星期三 · 丙午年十一月十六</text>
+        fill="#8b949e" letter-spacing="0.5">星期四 · 丙午年十一月十六</text>
 
   <!-- 分隔线 1 -->
   <line x1="40" y1="195" x2="760" y2="195"
@@ -67,11 +67,11 @@
         fill="#5a636e" letter-spacing="1.5">今日金价</text>
 
   <text x="460" y="292" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="46"
-        font-weight="700" fill="#c9a961">782.47<tspan
+        font-weight="700" fill="#c9a961">782.9<tspan
         font-size="16" opacity="0.7"> 元/克</tspan></text>
 
   <text x="460" y="348" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="13"
-        fill="#8b949e">高 785.15 · 低 782.18</text>
+        fill="#8b949e">高 785.15 · 低 778.88</text>
 
   <!-- 分隔线 2 -->
   <line x1="40" y1="388" x2="760" y2="388"
@@ -87,15 +87,15 @@
   <text x="40" y="465" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">壹</text>
   <text x="80" y="465" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">中央气象台：23 日至 26 日新一轮寒潮将影响我国大部，北方大部和江南…</text>
+        fill="#e8edf2">CNNIC 报告：我国网民规模达 11.34 亿人，互联网普及率达 80…</text>
   <text x="40" y="505" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">贰</text>
   <text x="80" y="505" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">2027 年贺岁金银纪念币 12 月 25 日正式发行：一套共 2 枚，…</text>
+        fill="#e8edf2">我国微短剧用户规模达 7.7 亿人，较 2025 年 12 月增长 1.…</text>
   <text x="40" y="545" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">叁</text>
   <text x="80" y="545" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">今年我国快递业务量已突破 2000 亿件，超过 2025 年全年的业务量…</text>
+        fill="#e8edf2">商务部：2026 年消费品以旧换新累计带动相关商品销售额超 2.4 万亿…</text>
 
   <!-- 网址 -->
   <text x="760" y="588" text-anchor="end"
