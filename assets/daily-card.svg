@@ -37,10 +37,10 @@
 
   <!-- 日期 -->
   <text x="40" y="130" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="38"
-        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-26</text>
+        font-weight="700" fill="#e8edf2" letter-spacing="1">2026-12-27</text>
 
   <text x="40" y="162" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#8b949e" letter-spacing="0.5">星期六 · 丙午年十一月十九</text>
+        fill="#8b949e" letter-spacing="0.5">星期日 · 丙午年十一月十九</text>
 
   <!-- 分隔线 1 -->
   <line x1="40" y1="195" x2="760" y2="195"
@@ -87,15 +87,15 @@
   <text x="40" y="465" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">壹</text>
   <text x="80" y="465" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">《2026 中国制造强国发展指数报告》发布，我国制造强国发展指数稳居全球…</text>
+        fill="#e8edf2">2027 年日历和 2021 年一模一样：所有日期对应的星期排布完全一致…</text>
   <text x="40" y="505" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">贰</text>
   <text x="80" y="505" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">央行上海总部：11 月份长三角地区人民币存款增加 2467 亿元，同比多…</text>
+        fill="#e8edf2">12 月 28 日夜空将迎 “木星合月”：27 日夜间至 28 日清晨，…</text>
   <text x="40" y="545" font-family="STSong, SimSun, Songti SC, Noto Serif SC, serif" font-size="20"
         fill="#5ec9b8" opacity="0.55">叁</text>
   <text x="80" y="545" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#e8edf2">商务部：1-11 月全国吸收外资 6616.3 亿元人民币，同比下降 4…</text>
+        fill="#e8edf2">2027 年 1 月 1 日起部分车型车船税优惠政策调整：取消对节能汽车…</text>
 
   <!-- 网址 -->
   <text x="760" y="588" text-anchor="end"
