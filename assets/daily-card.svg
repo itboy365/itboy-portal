@@ -40,7 +40,7 @@
         font-weight="700" fill="#e8edf2" letter-spacing="1">2027-01-02</text>
 
   <text x="40" y="162" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="14"
-        fill="#8b949e" letter-spacing="0.5">星期六 · 丙午年十一月廿五</text>
+        fill="#8b949e" letter-spacing="0.5">星期五 · 丙午年十一月廿五</text>
 
   <!-- 分隔线 1 -->
   <line x1="40" y1="195" x2="760" y2="195"
